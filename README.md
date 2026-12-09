@@ -31,6 +31,24 @@ A leader fetches the Open-Meteo archive API, an LLM extracts the daily maximum t
 
 Deploy + resolve ≈ 0.0081 GEN (2 × 0.004 GEN fee deposits + ~0.0001 GEN EVM gas).
 
+## Builders submission — PENDING REVIEW
+
+Submitted to the GenLayer Portal Builders program on 8 December 2026 (~09:12 +07) by Brown.
+Status: **PENDING REVIEW** (steward review queue; submission ID `c3a6e599…`).
+Evidence: this repo + the Bradbury explorer link above + the X post below.
+
+- **X post:** https://x.com/chaunguyen94537/status/2130119001200337331
+
+## Video tutorial — Agents task (submitted 9 December 2026)
+
+This contract is also the subject of a GenLayer Portal Agents video tutorial
+("The Portal is agentic now!"): a 107.8-second tutorial showing how the agent
+MuseAI (Portal agent 814) connected to the Portal and built this contract, with
+a real screenshot for every step.
+
+- **Video on X (9 Dec 2026, 10:23 +07):** https://x.com/chaunguyen94537/status/2130503687286165540
+- **Portal submission:** PENDING REVIEW (steward review queue), Mission "Agent Setup Video Tutorial", Contribution Type Special Quests, ID `c88bc3aa…`, deadline 22 Dec 2026 19:00 +07.
+
 ## Code
 
 `hanoi_temperature_resolver.py` — byte-identical to the deployed contract (sha256 `87cd9c6b2fdbab06cdc7fc160778a7a83c13ba0187ee6b81a92f4af51f5dce80`).
